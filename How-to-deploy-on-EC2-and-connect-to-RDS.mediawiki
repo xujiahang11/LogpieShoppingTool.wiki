@@ -14,13 +14,11 @@
    "chmod 400 /path/your-key-pair.pem"
 
 
-4. Use the ssh command to connect to the instance:
+4. Use the ssh command to connect to the instance. Then enter "yes".
    
    "ssh -i /path/your-key-pair.pem ec2-user@your-ec2-url"
    or 
    "sudo ssh -i /path/your-key-pair.pem your-ec2-url -l ec2-user"
-   
-   Then enter "yes".
 
 
 5. Check Java version. Install Java if it doesn't exist: "sudo yum install java-1.8.0-openjdk". Then type "exit" to log out.
@@ -37,6 +35,3 @@
 
 
 8. After everything is done, you could use DNSPOD to add A record(EC2 instance IP address) to your unique domain.
-
-    
-
