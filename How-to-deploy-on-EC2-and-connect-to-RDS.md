@@ -35,7 +35,7 @@
    
    "sudo nohup java -jar LogpieShoppingTool-1.0.jar --server.port=80 &"
 
-_*On linux ports below 1024 can be opened only by root, so the port 80 is restricted by default. If you want your service on port 80, you need use "sudo" and "--server.port=80" to specify. _
+_On linux ports below 1024 can be opened only by root, so the port 80 is restricted by default. If you want your service on port 80, you need use "sudo" and "--server.port=80" to specify._
 
 
 8. After everything is done, you could use DNSPOD to add A record(EC2 instance IP address) to your unique domain.
