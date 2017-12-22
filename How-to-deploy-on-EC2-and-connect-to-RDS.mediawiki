@@ -38,7 +38,5 @@
 
 8. After everything is done, you could use DNSPOD to add A record(EC2 instance IP address) to your unique domain.
 
-
-Complete.
     
 
