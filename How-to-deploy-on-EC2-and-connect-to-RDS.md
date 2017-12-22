@@ -1,13 +1,13 @@
-1. Create an RDS instance following its tutorial. Import your schema and data if necessary(can use MySQLWorkbench). In the security group, you need to change the inbound SSH traffic from your IP address to anyone:
+## 1. Create an RDS instance following its tutorial. Import your schema and data if necessary(can use MySQLWorkbench). In the security group, you need to change the inbound SSH traffic from your IP address to anyone:
    
-   MySQL TCP 3306 0.0.0.0/0
+   ### MySQL TCP 3306 0.0.0.0/0
 
 
-2. Create an EC2 instance. Leave data tier blank. Choose default VPC and the security group associated with your RDS instance. You also set up the security group inbound traffic as following:
+## 2. Create an EC2 instance. Leave data tier blank. Choose default VPC and the security group associated with your RDS instance. You also set up the security group inbound traffic as following:
    
-   HTTP TCP 80 0.0.0.0/0
-   Custom TCP Rule TCP 8080 0.0.0.0/0
-   SSH TCP 22 0.0.0.0/0
+   ### HTTP TCP 80 0.0.0.0/0
+###    Custom TCP Rule TCP 8080 0.0.0.0/0
+###    SSH TCP 22 0.0.0.0/0
 
 3. Use the chmod command to make sure that your private key file isn't publicly viewable:
    
